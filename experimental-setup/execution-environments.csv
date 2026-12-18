@@ -1,0 +1,6 @@
+system_id,processor,cpu_cores,cpu_threads,memory_gb,operating_system,worker_threads
+NUC-U26,12th Gen Intel(R) Core(TM) i7-1260P,12,16,32,Ubuntu 26.04 LTS,5
+Intel-U22,12th Gen Intel(R) Core(TM) i7-12700K,12,20,32,Ubuntu 22.04.5 LTS,5
+Intel-U26,12th Gen Intel(R) Core(TM) i7-12700K,12,20,32,Ubuntu 26.04 LTS,5
+EPYC-U24,AMD EPYC 7443 24-Core Processor,48,96,256,Ubuntu 24.04.3 LTS,10
+EPYC-U22,AMD EPYC 7742 64-Core Processor,128,256,1024,Ubuntu 22.04.5 LTS,10

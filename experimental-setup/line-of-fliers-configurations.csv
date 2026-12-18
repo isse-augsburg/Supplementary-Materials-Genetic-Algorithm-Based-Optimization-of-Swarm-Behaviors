@@ -1,0 +1,5 @@
+run_id,system_id,selection,crossover,mutation_probability_strategy,mutation_operator
+L1,EPYC-U24,Fitness-proportionate,Non-uniform arithmetic,Srinivas and Patnaik,Uniform
+L2,Intel-U22,Fitness-proportionate,BLX-α,Srinivas and Patnaik,Muehlenbein
+L3,Intel-U26,Fitness-proportionate,BLX-α,Constant,Muehlenbein
+L4,NUC-U26,Tournament,Non-uniform arithmetic,Constant,Non-uniform

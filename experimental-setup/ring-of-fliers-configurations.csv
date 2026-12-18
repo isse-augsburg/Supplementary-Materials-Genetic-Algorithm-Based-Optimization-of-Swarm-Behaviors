@@ -1,0 +1,9 @@
+run_id,system_id,selection,crossover,mutation_probability_strategy,mutation_operator
+R1,EPYC-U24,Tournament,Non-uniform arithmetic,Constant,Non-uniform
+R2,EPYC-U24,Fitness-proportionate,Heuristic,Srinivas and Patnaik,Muehlenbein
+R3,EPYC-U22,Exponential ranking,BLX-α,Srinivas and Patnaik,Uniform
+R4,NUC-U26,Linear ranking,Simple,Constant,Uniform
+R5,Intel-U26,Fitness-proportionate,BLX-α,Constant,Muehlenbein
+R6,Intel-U22,Fitness-proportionate,BLX-α,Srinivas and Patnaik,Muehlenbein
+R7,EPYC-U22,Fitness-proportionate,BLX-α,Srinivas and Patnaik,Uniform
+R8,EPYC-U24,Fitness-proportionate,Non-uniform arithmetic,Srinivas and Patnaik,Uniform

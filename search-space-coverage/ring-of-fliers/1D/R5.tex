@@ -1,0 +1,120 @@
+\documentclass[11pt,border=8pt]{standalone}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\ifdefined\pdfvariable\pdfvariable suppressoptionalinfo 767\relax\fi
+\usepackage[T1]{fontenc}
+\usepackage[sc]{mathpazo}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\begin{document}
+\begin{minipage}{18cm}
+\centering
+\textbf{Ring-of-Fliers\quad R5}\enspace 1D search-space coverage\par\medskip
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=3 by 1, horizontal sep=1.8cm}, width=.30\linewidth, height=.30\linewidth, xmin=0, xmax=1, ymin=0, grid=major, grid style={draw=gray!20}, tick label style={font=\scriptsize}, label style={font=\small}, ylabel={Count}]
+\nextgroupplot[xlabel={Center urge}, ymax=23015]
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.00000,0) (0.00000,2) (0.03125,2) (0.03125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.03125,0) (0.03125,3) (0.06250,3) (0.06250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.06250,0) (0.06250,7) (0.09375,7) (0.09375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.09375,0) (0.09375,3) (0.12500,3) (0.12500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.12500,0) (0.12500,5) (0.15625,5) (0.15625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.15625,0) (0.15625,3) (0.18750,3) (0.18750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.18750,0) (0.18750,2) (0.21875,2) (0.21875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.21875,0) (0.21875,2) (0.25000,2) (0.25000,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.25000,0) (0.25000,4) (0.28125,4) (0.28125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.28125,0) (0.28125,5) (0.31250,5) (0.31250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.31250,0) (0.31250,10) (0.34375,10) (0.34375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.34375,0) (0.34375,16) (0.37500,16) (0.37500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.37500,0) (0.37500,167) (0.40625,167) (0.40625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.40625,0) (0.40625,2725) (0.43750,2725) (0.43750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.43750,0) (0.43750,8200) (0.46875,8200) (0.46875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.46875,0) (0.46875,11842) (0.50000,11842) (0.50000,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.50000,0) (0.50000,21310) (0.53125,21310) (0.53125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.53125,0) (0.53125,4569) (0.56250,4569) (0.56250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.56250,0) (0.56250,644) (0.59375,644) (0.59375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.59375,0) (0.59375,170) (0.62500,170) (0.62500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.62500,0) (0.62500,86) (0.65625,86) (0.65625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.65625,0) (0.65625,64) (0.68750,64) (0.68750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.68750,0) (0.68750,22) (0.71875,22) (0.71875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.71875,0) (0.71875,30) (0.75000,30) (0.75000,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.75000,0) (0.75000,16) (0.78125,16) (0.78125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.78125,0) (0.78125,31) (0.81250,31) (0.81250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.81250,0) (0.81250,25) (0.84375,25) (0.84375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.84375,0) (0.84375,22) (0.87500,22) (0.87500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.87500,0) (0.87500,7) (0.90625,7) (0.90625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.90625,0) (0.90625,2) (0.93750,2) (0.93750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.93750,0) (0.93750,4) (0.96875,4) (0.96875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.96875,0) (0.96875,2) (1.00000,2) (1.00000,0)};
+\nextgroupplot[xlabel={Separation urge}, ymax=13470]
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.00000,0) (0.00000,2) (0.03125,2) (0.03125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.03125,0) (0.03125,2) (0.06250,2) (0.06250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.06250,0) (0.06250,4) (0.09375,4) (0.09375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.09375,0) (0.09375,3) (0.12500,3) (0.12500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.12500,0) (0.12500,3) (0.15625,3) (0.15625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.15625,0) (0.15625,2) (0.18750,2) (0.18750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.18750,0) (0.18750,2) (0.21875,2) (0.21875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.21875,0) (0.21875,2) (0.25000,2) (0.25000,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.25000,0) (0.25000,4) (0.28125,4) (0.28125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.28125,0) (0.28125,6) (0.31250,6) (0.31250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.31250,0) (0.31250,9) (0.34375,9) (0.34375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.34375,0) (0.34375,16) (0.37500,16) (0.37500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.37500,0) (0.37500,12) (0.40625,12) (0.40625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.40625,0) (0.40625,23) (0.43750,23) (0.43750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.43750,0) (0.43750,35) (0.46875,35) (0.46875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.46875,0) (0.46875,79) (0.50000,79) (0.50000,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.50000,0) (0.50000,444) (0.53125,444) (0.53125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.53125,0) (0.53125,1233) (0.56250,1233) (0.56250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.56250,0) (0.56250,3992) (0.59375,3992) (0.59375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.59375,0) (0.59375,4604) (0.62500,4604) (0.62500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.62500,0) (0.62500,1807) (0.65625,1807) (0.65625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.65625,0) (0.65625,2142) (0.68750,2142) (0.68750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.68750,0) (0.68750,4207) (0.71875,4207) (0.71875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.71875,0) (0.71875,5342) (0.75000,5342) (0.75000,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.75000,0) (0.75000,9633) (0.78125,9633) (0.78125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.78125,0) (0.78125,12472) (0.81250,12472) (0.81250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.81250,0) (0.81250,3073) (0.84375,3073) (0.84375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.84375,0) (0.84375,580) (0.87500,580) (0.87500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.87500,0) (0.87500,161) (0.90625,161) (0.90625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.90625,0) (0.90625,66) (0.93750,66) (0.93750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.93750,0) (0.93750,23) (0.96875,23) (0.96875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.96875,0) (0.96875,17) (1.00000,17) (1.00000,0)};
+\nextgroupplot[xlabel={Flat urge}, ymax=6193]
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.00000,0) (0.00000,39) (0.03125,39) (0.03125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.03125,0) (0.03125,60) (0.06250,60) (0.06250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.06250,0) (0.06250,107) (0.09375,107) (0.09375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.09375,0) (0.09375,123) (0.12500,123) (0.12500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.12500,0) (0.12500,170) (0.15625,170) (0.15625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.15625,0) (0.15625,207) (0.18750,207) (0.18750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.18750,0) (0.18750,318) (0.21875,318) (0.21875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.21875,0) (0.21875,400) (0.25000,400) (0.25000,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.25000,0) (0.25000,448) (0.28125,448) (0.28125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.28125,0) (0.28125,498) (0.31250,498) (0.31250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.31250,0) (0.31250,552) (0.34375,552) (0.34375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.34375,0) (0.34375,557) (0.37500,557) (0.37500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.37500,0) (0.37500,768) (0.40625,768) (0.40625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.40625,0) (0.40625,1073) (0.43750,1073) (0.43750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.43750,0) (0.43750,1755) (0.46875,1755) (0.46875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.46875,0) (0.46875,2194) (0.50000,2194) (0.50000,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.50000,0) (0.50000,3107) (0.53125,3107) (0.53125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.53125,0) (0.53125,3378) (0.56250,3378) (0.56250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.56250,0) (0.56250,2850) (0.59375,2850) (0.59375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.59375,0) (0.59375,3156) (0.62500,3156) (0.62500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.62500,0) (0.62500,3090) (0.65625,3090) (0.65625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.65625,0) (0.65625,3355) (0.68750,3355) (0.68750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.68750,0) (0.68750,3701) (0.71875,3701) (0.71875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.71875,0) (0.71875,5734) (0.75000,5734) (0.75000,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.75000,0) (0.75000,3314) (0.78125,3314) (0.78125,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.78125,0) (0.78125,2846) (0.81250,2846) (0.81250,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.81250,0) (0.81250,2544) (0.84375,2544) (0.84375,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.84375,0) (0.84375,1552) (0.87500,1552) (0.87500,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.87500,0) (0.87500,1031) (0.90625,1031) (0.90625,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.90625,0) (0.90625,555) (0.93750,555) (0.93750,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.93750,0) (0.93750,327) (0.96875,327) (0.96875,0)};
+\addplot[draw=none, fill=green!55!black, fill opacity=.72] coordinates {(0.96875,0) (0.96875,191) (1.00000,191) (1.00000,0)};
+\end{groupplot}
+\end{tikzpicture}
+\par
+\end{minipage}
+\end{document}
